@@ -23,7 +23,7 @@ public class Pokemon {
     }
 
     //multitype constructor
-    public Pokemon(String typeOne, String typeTwo, String ability, int hp, int atk, int def, int spatk, int spdef, int spd) {
+    public Pokemon(String typeOne, String typeTwo,String ability , int hp, int atk, int def, int spatk, int spdef, int spd) {
         this.typeOne = typeOne;
         this.typeTwo = typeTwo;
         this.ability = ability;
